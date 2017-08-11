@@ -6,3 +6,6 @@
 * Merge Sort
 * Heap Sort
 * Counting Sort
+-----------------------------------------------------------
+**Bubble Sort**
+* 
