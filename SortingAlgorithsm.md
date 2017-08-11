@@ -17,7 +17,8 @@ O(2N)
 * O(2N) denotes an algorithm whose growth doubles with each additon to the input data set.
 
 O(log N)/Logarithmic Complexity:
-* 
+
+
 O(n log n)
 * A nice combination of O(n) and O(log n)
 * Normally there’s 2 parts to the sort, the first loop is O(n), the second is O(log n), combining to form O(n log n) 1 item takes 2 seconds, 10 items takes 12 seconds, 100 items takes 103 seconds.
