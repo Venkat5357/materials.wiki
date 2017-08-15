@@ -1,4 +1,4 @@
-                                     **Welcome to Java Design Patterns(Gang of Four)**
+                                     # Welcome to Java Design Patterns(Gang of Four)
 
 * Gang of Four - refers to authors of design patterns
 
