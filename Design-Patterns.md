@@ -4,9 +4,9 @@
 
 * The Gang of Four breaks patterns into 3 Groups
 
-* [Creational](https://github.com/Venkat5357/interviewquestions.io/wiki/creational) 
-* [Structural](https://github.com/Venkat5357/interviewquestions.io/wiki/MethodOverloadingandOverriding)
-* [Behavioral](https://github.com/Venkat5357/interviewquestions.io/wiki/MethodOverloadingandOverriding)
+* [Creational](https://github.com/Venkat5357/materials/wiki/creational) 
+* [Structural](https://github.com/Venkat5357/materials/wiki/structural)
+* [Behavioral](https://github.com/Venkat5357/materials/wiki/behavioral)
 
 Creational Design Patterns
 * is all about Class instantiation.
