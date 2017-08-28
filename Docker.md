@@ -1,3 +1,36 @@
+important thing to note is that the code within the running container is not updated. Another core principle of containers and microservices is that the code and configuration within a container is immutable. To put it another way: you don’t update a container, you replace it.
+
+**Docker Engine:**
+* central piece of Docker. It is a lightweight runtime that builds and runs your Docker containers.
+* runtime consists of a daemon that communicates with the Docker client and execute commands to build, ship, and run containers.
+
+**Docker Images:**
+* images are read-only templates from which Docker containers are launched.
+* image consists of a series of layers.
+* Docker makes use of a union filesystem to combine these layers into a single image.
+* Union filesystems allow files and directories of separate filesystems, known as branches, to be transparently overlaid, forming a single coherent filesystem.
+* Multiple versions of an image may be stored in the registry using the format image-name:tag.
+* By default, the tag value is latest and typically refers to the latest release of the image.
+
+**Docker Compose:**
+* tool that allows you to define and run applications with one or more Docker containers.
+* You define your set of containers in a YAML configuration file, and it manages the runtime configuration of the containers.
+
+**Common commands for Docker Compose:-**
+
+* up Create and start containers
+* restart Restart services
+* build Build or rebuild services
+* scale Set number of containers for a service
+* stop Stop services
+* kill Kill containers
+* logs View output from containers
+* ps List containers
+
+**Docker Swarm:**
+* allows you to run a multi-container application on multiple hosts.
+* It allows you to create and access a pool of Docker hosts using the full suite of Docker tools.
+
 **Docker-level commands:**
 
 **docker ps**
