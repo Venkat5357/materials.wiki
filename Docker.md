@@ -80,12 +80,12 @@ It’s as simple as: docker run -P -d --name mongodb mongo
 
 **Common options for the docker run command**
 Option 	Purpose
--i 		Keep STDIN open even if not attached
--t 		Allocate a pseudo-TTY
--d 		Run container in background and print container ID
---name 	Assign a name to the container
---rm 	Automatically remove the container when it exits
--e 		Set environment variable
--P 		Publish all exposed ports to random ports on the host
--p 		Publish a container’s port(s) to the specified host port
--m 		Limit the memory
+* -i 		Keep STDIN open even if not attached
+* -t 		Allocate a pseudo-TTY
+* -d 		Run container in background and print container ID
+* --name 	Assign a name to the container
+* --rm 	Automatically remove the container when it exits
+* -e 		Set environment variable
+* -P 		Publish all exposed ports to random ports on the host
+* -p 		Publish a container’s port(s) to the specified host port
+* -m 		Limit the memory
