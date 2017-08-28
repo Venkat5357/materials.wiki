@@ -77,3 +77,15 @@ It’s as simple as: docker run -P -d --name mongodb mongo
 * the -d says to run the container as a daemon (e.g. in the background)
 * the –name mongodb says what name to assign to the container instance (names must be unique across all running container instances. If you don’t supply one, you will get a random semi-friendly name like: modest_poitras)
 * the mongo at the end indicates which image definition to use 
+
+**Common options for the docker run command**
+Option 	Purpose
+-i 		Keep STDIN open even if not attached
+-t 		Allocate a pseudo-TTY
+-d 		Run container in background and print container ID
+--name 	Assign a name to the container
+--rm 	Automatically remove the container when it exits
+-e 		Set environment variable
+-P 		Publish all exposed ports to random ports on the host
+-p 		Publish a container’s port(s) to the specified host port
+-m 		Limit the memory
