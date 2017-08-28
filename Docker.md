@@ -27,6 +27,20 @@ important thing to note is that the code within the running container is not upd
 * logs View output from containers
 * ps List containers
 
+**Docker Hub:-**
+* software-as-a-service (SaaS) registry service.
+* You can search, manage, push, and pull images to this registry.
+* The images can be manually pushed to the registry using the docker push command. Alternatively, they can be built when changes are pushed to a GitHub or Bitbucket repository.
+
+Common Docker Hub commands
+**Command 	Purpose**
+* login 		Register or log in to a Docker registry
+* search 		Search the Docker Hub for images
+* pull 		Pull an image or a repository from a registry
+* push 		Push an image or a repository to a registry
+* logout 		Log out from a Docker registry
+* tag 		Tag an image into a repository
+
 **Docker Swarm:**
 * allows you to run a multi-container application on multiple hosts.
 * It allows you to create and access a pool of Docker hosts using the full suite of Docker tools.
