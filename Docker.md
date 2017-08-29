@@ -62,6 +62,9 @@ Common Docker Hub commands
 **docker push**
 * command publishes a built container definition to a repository, typically DockerHub.
 
+**docker rmi docker rmi [OPTIONS] IMAGE [IMAGE...]**
+* removes image from local repository.
+
 **Container-specific commands (commands take either a container ID or container Name as a parameter:)**
 
 **docker stats [container name/ID] [container name/ID]**
