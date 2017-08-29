@@ -1,5 +1,7 @@
 important thing to note is that the code within the running container is not updated. Another core principle of containers and microservices is that the code and configuration within a container is immutable. To put it another way: you don’t update a container, you replace it.
 
+* USE ClT+PQ to exist interactive container(interactive container is when u use docker run -it [container name]
+
 **Docker Engine:**
 * central piece of Docker. It is a lightweight runtime that builds and runs your Docker containers.
 * runtime consists of a daemon that communicates with the Docker client and execute commands to build, ship, and run containers.
