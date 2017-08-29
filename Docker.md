@@ -98,7 +98,8 @@ Option 	Purpose
 * -t 		Allocate a pseudo-TTY
 * -d 		Run container in background and print container ID
 * --name 	Assign a name to the container
-* --rm 	Automatically remove the container when it exits
+* -a            List container that you have run but existed
+* --rm 	        Automatically remove the container when it exits
 * -e 		Set environment variable
 * -P 		Publish all exposed ports to random ports on the host
 * -p 		Publish a container’s port(s) to the specified host port
