@@ -94,7 +94,14 @@ Common Docker Hub commands
 * list all running containers, showing information on them including their ID, name, base image name, and port forwarding.
 
 **docker build**
-* used to define a container — it processes the Dockerfile and creates a new container definition. We’ll use this to define our microservice containers.
+* used to build images from dockerfile
+Syntax
+* docker build  -t ImageName:TagName dir
+Options
+-t − is to mention a tag to the image
+* ImageName − This is the name you want to give to your image.
+* TagName − This is the tag you want to give to your image.
+* Dir − The directory where the Docker File is present.
 
 **docker pull [image name]**
 * command pulls the container image from the remote repository and stores the definition locally.
@@ -102,13 +109,17 @@ Common Docker Hub commands
 **docker run**
 * command starts a container based on a local or remote (e.g. DockerHub) container definition.
 
+**Managing Ports:-**
+* EX: docker run -p 8080:8080 -p 50000:50000 jenkins 
+* The left-hand side of the port number mapping is the Docker host port to map to and the right-hand side is the Docker container port number.
+
 **docker push**
 * command publishes a built container definition to a repository, typically DockerHub.
 
 **docker rmi docker rmi [OPTIONS] IMAGE [IMAGE...]**
 * removes image from local repository.
 
-*** docker stop $(docker ps -aq)**
+**docker stop $(docker ps -aq)**
 * To Stop all active running containers us docker stop $(docker ps -aq).
 
 **Container-specific commands (commands take either a container ID or container Name as a parameter:)**
@@ -120,10 +131,11 @@ Common Docker Hub commands
 * command shows the latest output from the container. The -f option “follows” the output, much like a console “tail-f” command would.
 
 **docker inspect [container name/ID]**
-* command dumps all of the configuration information on the container in JSON format.
+* command dumps all of the configuration information on the container in JSON format.(like exposed ports)
 
 **docker port [container name/ID]**
 * command shows all of the port forwarding between the container host and the container.
+* Syntax : docker inspect Container/Image 
 
 **docker exec [-i] [-t] [container name/ID]**
 * command executes a command on the target container (-i indicates to run interactively, -t is pseudo-tty). 
