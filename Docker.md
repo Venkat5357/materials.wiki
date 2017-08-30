@@ -1,8 +1,46 @@
+Docker
+
+* Docker needs root to work (to create namesapce,cgroups etc) when launching new containers.
+* by default docker daemon listens on a local unix socket called docker.sock in var/run.
+* Instead of needing to be root we can grant normal users the ability to make and break containers without having to give them root by adding them  to the docker group.
+
+* libcontainer is now the default execution driver on Docker instead of LXC.
+
+
+Containers:-
+* Every container shares a single common linux kerel in the host.
+* container is an isolated and independent instance of user space(root file system,process trees,networking stacks etc).
+* Each container can have it's own root file system,so its own (etc,dev,var etc),own process tress(PID),own network stack(like it's own IP Address and port range,own rooting table etc).
+* This kind of isolation is accomplished via a feature of the Linux kernel called namespaces a vital component to building good containers.
+
+Containers users kernel features like(Namespace,cgroups,capabilites).
+
+Namespaces:-
+* Linux kernel namespaces allows us to partition various aspects of the system including but not limited to process tree,networking,filesystems and mounts and user namespaces.
+* usernamespace enables us to have user accounts that have root privilage inside a container but not outside of the container.
+
+cgroups(control groups):
+* less important and more of a nice to have for decent container system.
+* cgroups allows us to group resources and apply limits.
+* incase of containers we map containers to cgroups in a 1:1 mapping 
+* cgroups allows us to set limits on how much CPU,memory,block IO that the container has access to.
+
+Capabilites:-
+* gives us fine grain control over what privileges a user or a process gets.
+* capabilites take those privileges of the root user and break them down to small privileges and we assign those smaller privileges.
+
+
+
+
 important thing to note is that the code within the running container is not updated. Another core principle of containers and microservices is that the code and configuration within a container is immutable. To put it another way: you don’t update a container, you replace it.
 
 * USE ClT+PQ to exist interactive container(interactive container is when u use docker run -it [container name]
 
-**Docker Engine:**
+**Major Docker Components to make up a common single host non clustered Docker Environment**
+
+**Docker Engine (another name for docker deamon):**
+* It's the shipping yard itself.
+*provides application infrastructure and runtime dependencies like root file system,network stacks,process hierarchies.variables,access to the kernel,resource allocation etc.
 * central piece of Docker. It is a lightweight runtime that builds and runs your Docker containers.
 * runtime consists of a daemon that communicates with the Docker client and execute commands to build, ship, and run containers.
 
@@ -13,6 +51,9 @@ important thing to note is that the code within the running container is not upd
 * Union filesystems allow files and directories of separate filesystems, known as branches, to be transparently overlaid, forming a single coherent filesystem.
 * Multiple versions of an image may be stored in the registry using the format image-name:tag.
 * By default, the tag value is latest and typically refers to the latest release of the image.
+
+Docker Containers:-
+
 
 **Docker Compose:**
 * tool that allows you to define and run applications with one or more Docker containers.
