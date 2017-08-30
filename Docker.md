@@ -108,6 +108,9 @@ Common Docker Hub commands
 **docker rmi docker rmi [OPTIONS] IMAGE [IMAGE...]**
 * removes image from local repository.
 
+*** docker stop $(docker ps -aq)**
+* To Stop all active running containers us docker stop $(docker ps -aq).
+
 **Container-specific commands (commands take either a container ID or container Name as a parameter:)**
 
 **docker stats [container name/ID] [container name/ID]**
