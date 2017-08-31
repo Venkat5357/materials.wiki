@@ -46,7 +46,7 @@ important thing to note is that the code within the running container is not upd
 
 **Docker Images:**
 * images are read-only templates from which Docker containers are launched.
-* using dockerfile you can create images(* [Dockerfile](https://github.com/Venkat5357/materials/wiki/unix)
+* using dockerfile you can create images[Dockerfile](https://github.com/Venkat5357/materials/wiki/Dockerfile)
 * image consists of a series of layers.
 * base image at the bottom has our rootfs(rootfile system).
 * There's actually another layer below that sometimes.when we start a container there is actually a small bootfs exists below the rootfs and won't be there after container started.
