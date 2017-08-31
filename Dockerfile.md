@@ -4,16 +4,19 @@
 * used # for comments.
 * every instruction in docker file creates a new layer in our image.
 * to avoid creating new layers for every instruction you can combine those instructions.
-
 * Please note that the name of the file has to be "Dockerfile" with "D" as capital.
 
-* Some Dockerfile Instructions:-
-* FROM 			ubuntu 			- tell docker from which base image you want to base your image from. and every dockerfile starts with FROM.
+***Some Dockerfile Instructions:-**
+* FROM  			
+* tell docker from which base image you want to base your image from. and every dockerfile starts with FROM.
+* Syntax Ex : FROM Ubuntu
 
-* MAINTAINER  	venkatesh@gmail.com -  person who is going to maintain this image
+**MAINTAINER**
+*  person who is going to maintain this image.
 * MAINTAINER can go anywhere in the dockerfile.
+* Syntax Ex : MAINTAINER  venkatesh@gmail.com
 
-* RUN  
+**RUN**
 * it's a build time instruction.
 * used to run instructions against the image.
 * used to install apps to images.
@@ -24,10 +27,7 @@ Example:-
 [ex: RUN apt-get update && apt-get install -y \
          apache2 && apt-get vim]
 
-* 
-
-
-* CMD 
+**CMD**
 * similar to RUN but used to execute a command at runtime when the container is executed.
 * There can be one CMD instruction per Dockerfile.(we can specify more but only the lastone will be effective).
 * runs commands inside the container when it's launched.
@@ -37,19 +37,19 @@ Example:-
 * commands get prepended to "/bin/sh -c".
 * you can use CMD echo $var1 - 
 
-*(Exec Form): 
+**(Exec Form): **
 * pass CMD formatted like a JSON array.
-* syntax : CMD ["command" ,"arg1" ex: CMD [“echo” , “hello world”] - Exec form
+* syntax : CMD ["command" ,"arg1"] ex: CMD [“echo” , “hello world”] - Exec form
 
-ENTRYPOINT : 
+**ENTRYPOINT**
 * command can also be used to execute commands at runtime for the container.
 * better and preferred method of specifying the default app to run inside of a container.
 * Entrypoint can't be overridden by specifying commands on the command line at runtime with the docker run command.
 * Anything we specify at the end of docker run command at runtime to run inside or our container it's gets interpreted as arguments to the ENTRYPOINT instruction. 
 * if ENTRYPOINT Specified CMD instructions in the dockerfile also get interpreted as arguments so long as we specify them in exact form.
-* Syntax: ENTRYPOINT command param1 
+* Syntax: ENTRYPOINT["command" ,"arg1"] 
 
-ENV 
+**ENV** 
 * command is used to set environment variables in the container.
 * syntax: ENV key value  ex: ENV name=venkatesh
 
