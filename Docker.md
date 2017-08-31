@@ -122,6 +122,9 @@ Options
 **docker run**
 * command starts a container based on a local or remote (e.g. DockerHub) container definition.
 
+**docker port*
+* command used to see the 
+
 **Managing Ports:-**
 * EX: docker run -p 8080:8080 -p 50000:50000 jenkins 
 * The left-hand side of the port number mapping is the Docker host port to map to and the right-hand side is the Docker container port number.
