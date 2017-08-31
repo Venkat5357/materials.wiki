@@ -1,4 +1,4 @@
-# Docker File
+**Docker File**
 * create your own Docker images using docker file.
 * simple text file for specify instructions one at a time,from top to bottom and left to right.
 * used # for comments.
@@ -7,7 +7,7 @@
 
 * Please note that the name of the file has to be "Dockerfile" with "D" as capital.
 
-Some Dockerfile Instructions:-
+* Some Dockerfile Instructions:-
 * FROM 			ubuntu 			- tell docker from which base image you want to base your image from. and every dockerfile starts with FROM.
 
 * MAINTAINER  	venkatesh@gmail.com -  person who is going to maintain this image
