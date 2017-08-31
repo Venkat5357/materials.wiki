@@ -1,4 +1,4 @@
-Docker File:- 
+# Docker File
 * create your own Docker images using docker file.
 * simple text file for specify instructions one at a time,from top to bottom and left to right.
 * used # for comments.
