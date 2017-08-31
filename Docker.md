@@ -47,13 +47,21 @@ important thing to note is that the code within the running container is not upd
 **Docker Images:**
 * images are read-only templates from which Docker containers are launched.
 * image consists of a series of layers.
-* Docker makes use of a union filesystem to combine these layers into a single image.
+* base image at the bottom has our rootfs(rootfile system).
+* There's actually another layer below that sometimes.when we start a container there is actually a small bootfs exists below the rootfs and won't be there after container started.
+* The higher layers of image always win when there are conflicts.
+* Docker makes use of a union filesystem(mount) to combine these layers into a single image.
 * Union filesystems allow files and directories of separate filesystems, known as branches, to be transparently overlaid, forming a single coherent filesystem.
+* union mounts all these layers in the image are mounted as read-only and then an additional layer added on top when we launch a container which is the only writable layer. 
 * Multiple versions of an image may be stored in the registry using the format image-name:tag.
 * By default, the tag value is latest and typically refers to the latest release of the image.
+* Images are stored on the host file system under var/lib/docker and then the name of the storage driver being used.
 
 Docker Containers:-
-
+* containers are like running instances of an image.
+* you can think of images are like build time constructs and containers are like runtime constructs.
+* Container optimizes OS images tend to have bare minium packages no GUI.
+* 
 
 **Docker Compose:**
 * tool that allows you to define and run applications with one or more Docker containers.
@@ -92,6 +100,11 @@ Common Docker Hub commands
 
 **docker ps**
 * list all running containers, showing information on them including their ID, name, base image name, and port forwarding.
+
+**docker images **
+* list all images downloaded under local repository
+[options] 
+* --tree - list how images and layers are linked.
 
 **docker build**
 * used to build images from dockerfile
