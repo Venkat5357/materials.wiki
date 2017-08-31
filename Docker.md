@@ -46,6 +46,7 @@ important thing to note is that the code within the running container is not upd
 
 **Docker Images:**
 * images are read-only templates from which Docker containers are launched.
+* using dockerfile you can create images(* [Dockerfile](https://github.com/Venkat5357/materials/wiki/unix)
 * image consists of a series of layers.
 * base image at the bottom has our rootfs(rootfile system).
 * There's actually another layer below that sometimes.when we start a container there is actually a small bootfs exists below the rootfs and won't be there after container started.
@@ -56,6 +57,7 @@ important thing to note is that the code within the running container is not upd
 * Multiple versions of an image may be stored in the registry using the format image-name:tag.
 * By default, the tag value is latest and typically refers to the latest release of the image.
 * Images are stored on the host file system under var/lib/docker and then the name of the storage driver being used.
+
 
 Docker Containers:-
 * containers are like running instances of an image.
