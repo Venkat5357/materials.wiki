@@ -19,6 +19,7 @@
 **RUN**
 * it's a build time instruction.
 * used to run instructions against the image.
+* every run instruction in docker file creates a new layer in our image.
 * used to install apps to images.
 * to avoid creating new layers for every instruction you can combine those instructions.
 Example:-
@@ -53,9 +54,12 @@ Example:-
 * command is used to set environment variables in the container.
 * syntax: ENV key value  ex: ENV name=venkatesh
 
-VOLUMES:
-* sharing data between containers.
-* decoupling data in volumes from containers.
+**EXPOSE**
+* EXPOSE command is used to associate a specified port to enable networking between the running process inside the container and the outside world (i.e. the host).
+Syntax: EXPOSE [port] Ex: EXPOSE 8080
+
+**VOLUME:**
+* The VOLUME command is used to enable access from your container to a directory on the host machine 
 * specify a directory within a container and store any data written to that location outside of the container's union file system.
 * Basically, store the data in a directory on the Docker host's file system.
 * Even if the container gets stopped or even deleted the data persists, as it's decoupled from the container.
@@ -63,8 +67,19 @@ EX : VOLUME /data - this will make the data directory in any containers launched
 * VOLUME instruction from within a dockerfile doesn't allow us to do a host mount(where we mount a file or a directory from the host into a container).
 * to delete volume use docker rm -v 
 
-ADD
-* 
+**ADD**
+* ADD command gets two arguments: a source and a destination.
+* basically copies the files from the source on the host into the container's own file system at the set destination.
+* however, the source is a URL (e.g. http://github.com/user/file/), then the contents of the URL are downloaded and placed at the destination.
+Example:
 
-WORKDIR: command is used to set the working directory of the container.
-* Syntax : WORKDIR dirname (The new working directory. If the directory does not exist, it will be added).
+* Usage: ADD [source directory or URL] [destination directory]
+* EX : ADD /my_app_folder /my_app_folder
+
+**WORKDIR**
+* command is used to set the working directory of the container.
+* Syntax : WORKDIR dirname[Ex: WORKDIR /test] (The new working directory. If the directory does not exist, it will be added).
+
+**USER**
+* USER directive is used to set the UID (or username) which is to run the container based on the image being built.
+Syntax: USER [UID] - EX: USER 751
