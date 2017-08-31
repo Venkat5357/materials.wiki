@@ -67,14 +67,19 @@ EX : VOLUME /data - this will make the data directory in any containers launched
 * VOLUME instruction from within a dockerfile doesn't allow us to do a host mount(where we mount a file or a directory from the host into a container).
 * to delete volume use docker rm -v 
 
+**COPY**
+* COPY only supports the basic copying of local files into the container.
+* while ADD has some features (like local-only tar extraction and remote URL support) that are not immediately obvious. Consequently, the best use for ADD is local tar file auto-extraction into the image, as in ADD rootfs.tar.xz /.
+
 **ADD**
 * ADD command gets two arguments: a source and a destination.
 * basically copies the files from the source on the host into the container's own file system at the set destination.
-* however, the source is a URL (e.g. http://github.com/user/file/), then the contents of the URL are downloaded and placed at the destination.
+* however, the source can also be URL (e.g. http://github.com/user/file/), then the contents of the URL are downloaded and placed at the destination.
 Example:
-
 * Usage: ADD [source directory or URL] [destination directory]
 * EX : ADD /my_app_folder /my_app_folder
+
+
 
 **WORKDIR**
 * command is used to set the working directory of the container.
