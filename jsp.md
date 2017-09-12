@@ -1,0 +1,43 @@
+Implicit Objects :-
+- 9 implicit objects (out,request,response,session,config,application,pageContext,page,exception)
+
+JSP lifecycle :-
+- _jspInit(),_jspService(),_jspDestroy()
+
+JSP Scripting Elements: 
+
+Scriptlet tag (<% %>):- 
+* used to write javacode.
+*  scriptlet tag can only declare variables not methods.
+* declaration of scriptlet tag is placed inside the _jspService() method.
+
+expression tag(<%= %>) : 
+* code placed within JSP expression tag is written to the output stream of the response.
+
+declaration tag (<%! %>):-  
+*  used to declare fields and methods.
+* code written inside the jsp declaration tag is placed outside the service() method of auto generated servlet.
+
+JSP Directives:
+
+pageDirective:
+* directive defines attributes that apply to an entire JSP page. 
+* some of the attributes are (import,contentType,extends,info,buffer,language,isELIgnored,isThreadSafe,autoFlush,session,pageEncoding,errorPage,isErrorPage)
+
+Include Directive:
+* includes contents of any resource.
+* includes the original content of the included resource at page translation time (better for static files)
+
+TagLib Directive:
+* JSP taglib directive is used to define a tag library that defines many tags.
+
+Forward():-
+ * This method is declared in RequestDispatcher Interface.
+ * Signature: forward(ServletRequest request, ServletResponse response)
+ * used to pass the request to another resource for further processing within the same server, another resource could be any servlet, jsp page any kind of file.
+* This is also called server side redirect.
+
+sendRedirect(): - 
+* used to redirect client request to some other location for further processing ,the new location is available on different server or different context.
+* also called as client side redirect.
+* This method is declared in HttpServletResponse.
