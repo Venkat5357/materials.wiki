@@ -2,7 +2,7 @@ Transaction Related
 
 Dirty Read:
 
-* occurs when a transaction is allowed to read data from a row that has been modified by another running transaction and not yet committed.
+* occurs when a transaction is allowed to read non committed data.
 
 Non-Repeatable Read:
 * non-repeatable read occurs, when during the course of a transaction, a row is retrieved twice and the values within the row differ between reads.
