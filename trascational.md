@@ -5,10 +5,10 @@ Dirty Read:
 * occurs when a transaction is allowed to read non committed data.
 
 Non-Repeatable Read:
-* non-repeatable read occurs, when during the course of a transaction, a row is retrieved twice and the values within the row differ between reads.
+* a row is retrieved twice and the values within the row differ between reads.
 
 Phantom Read:
-* occurs when, in the course of a transaction, two identical queries are executed, and the collection of rows returned by the second query is different from the first.
+* two identical queries are executed, and the collection of rows returned by the second query is different from the first.
 
 
 Trascation Isolation Levels:
