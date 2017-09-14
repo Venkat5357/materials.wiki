@@ -2,6 +2,7 @@
 * [Transactional Related](https://github.com/Venkat5357/materials/wiki/trascational)
 * [Java Design Patterns](https://github.com/Venkat5357/materials/wiki/Design-Patterns)
 * [Servlets&JSP](https://github.com/Venkat5357/materials/wiki/jsp)
+* [JPA&Hibernate](https://github.com/Venkat5357/materials/wiki/jpahibernate)
 * [Gradle](https://github.com/Venkat5357/materials/wiki/Gradle)
 * [OAuth2.0](https://github.com/Venkat5357/materials/wiki/OAuth2.0)
 * [Docker](https://github.com/Venkat5357/materials/wiki/Docker)
