@@ -2,10 +2,7 @@ FetchType.LAZY = Doesn’t load the relationships unless explicitly “asked for
 FetchType.EAGER = Loads ALL relationships
 
 User @OneToOne(fetch=FetchType.EAGER)  or @OneToOne(fetch=FetchType.LAZY) 
-
-
 JPA Cascade Types
-
 The cascade types supported by the Java Persistence Architecture are as below:
 
 CascadeType.PERSIST : means that save() or persist() operations cascade to related entities.
@@ -14,3 +11,15 @@ CascadeType.REFRESH : does the same thing for the refresh() operation.
 CascadeType.REMOVE : removes all related entities association with this setting when the owning entity is deleted.
 CascadeType.DETACH : detaches all related entities if a “manual detach” occurs.
 CascadeType.ALL : is shorthand for all of the above cascade operations.
+
+* Entity manager javax.persistence.EntityManager provides the operations from and to the database, e.g. find objects, persists them, remove objects from the database,
+
+JPA ENTITY LifeCycle:
+1) New / Transient: An object is instantiated but not yet associated with an Entity Manager and has no representation in the database.
+2) Managed / Persisted.
+3) Detached: Detached entity objects are objects in a special state in which they are not managed by any EntityManager but still represent objects in the database. Detached objects are often returned from a persistence tier to the web layer where they can be displayed to the end-user in some form. Changes can be made to a detached object, but these changes won\'t be persisted to the database until the entity is reassociated with a persistence context (the entity is merged back to an EntityManager to become managed again).
+4) Removed. 
+
+Hibernate Specific Cascade Types:
+
+orphan removal: =  which removes an owned object from the database when it’s removed from its owning relationship.
