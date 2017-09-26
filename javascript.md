@@ -8,6 +8,10 @@
 if we try to reference a variable which is neither declared nor defined - then the result is not defined.
 when we try to access a variable that is declared but not defined yet - then the result is  undefined
 
+* functions are objects in JavaScript, you can pass functions to other functions as variables.
+
+** CallBack function:
+* function that is passed as a parameter to another JavaScript function, and the callback function is run inside of the function it was passed into.
 
 **Closure:**
 * A closure is a function defined inside another function (called the parent function), and has access to variables that are declared and defined in the parent function scope.
