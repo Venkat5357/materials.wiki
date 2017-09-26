@@ -17,7 +17,8 @@ Variables declared in their own scope,parent function scope and global namespace
 * Global variables can be made local (private) with closures.
 * It makes it possible for a function to have "private" variables.
 
-In JavaScript, there are two sets of equality operators. The triple-equal operator === behaves like any traditional equality operator would: evaluates to true if the two expressions on either of its sides have the same type and the same value. The double-equal operator, however, tries to coerce the values before comparing them. 
+** == vs ===
+* “==” checks only for equality in value whereas “===” is a stricter equality test and returns false if either the value or the type of the two variables are different.
 
 **What is the drawback of creating true private methods in JavaScript?**
 Ans: they are very memory-inefficient, as a new copy of the method would be created for each instance.
