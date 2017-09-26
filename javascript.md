@@ -25,4 +25,4 @@ Ans: they are very memory-inefficient, as a new copy of the method would be crea
 *How to empty an arraylist in javascript
 Ans : 
 * Method 1 : arrayList = [] - will set the variable arrayList to a new empty array but if you have referenced this array from another variable, then the original reference array will remain unchanged.
-*Method 2 : arrayList.length = 0; - will clear the existing array by setting its length to 0. This way of emptying the array also updates all the reference variables that point to the original array
+* Method 2 : arrayList.length = 0; - will clear the existing array by setting its length to 0. This way of emptying the array also updates all the reference variables that point to the original array
