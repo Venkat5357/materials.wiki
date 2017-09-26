@@ -29,6 +29,11 @@ Ans: they are very memory-inefficient, as a new copy of the method would be crea
 * Method 3 : arrayList.splice(0, arrayList.length); - implementation above will also work perfectly. This way of emptying the array will also update all the references to the original array.
 
 * How do you check if an object is an array or not?
-* Ans 
-* best way to find out whether or not an object is an instance of a particular class is to use the toString method from Object.prototype
+* Ans  - best way to find out whether or not an object is an instance of a particular class is to useObject.prototype.toString.If you are using jQuery, then you can also use the jQuery isArray method.but isArray internally uses toString.
 
+* Javascript Hoisting:
+
+* Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope (to the top of the current script or the current function).
+* JavaScript only hoists declarations, not initializations.
+
+* instanceof operator checks the current object and returns true if the object is of the specified type
