@@ -1,13 +1,28 @@
 * global variables belong to the window object
 * local variable can only be used inside the function where it is defined
-* Global and local variables with the same name are different variables. Modifying one, does not modify the other.
+* Global and local variables with the same name are different variables. Modifying one does not modify the other.
 * Variables created without the keyword var, are always global, even if they are created inside a function.
 * a function without a name is called an anonymous function.
 
+**difference between undefined and not defined?**
+if we try to reference a variable which is neither declared nor defined - then the result is not defined.
+when we try to access a variable that is declared but not defined yet - then the result is  undefined
 
-Closure:
+
+**Closure:**
+* A closure is a function defined inside another function (called the parent function), and has access to variables that are declared and defined in the parent function scope.
+closure has access to variables in three scopes:
+Variables declared in their own scope,parent function scope and global namespace.
+
 * Global variables can be made local (private) with closures.
-* A closure is an inner function having access to the parent scope variables, even after the parent function has closed.
 * It makes it possible for a function to have "private" variables.
 
 In JavaScript, there are two sets of equality operators. The triple-equal operator === behaves like any traditional equality operator would: evaluates to true if the two expressions on either of its sides have the same type and the same value. The double-equal operator, however, tries to coerce the values before comparing them. 
+
+**What is the drawback of creating true private methods in JavaScript?**
+Ans: they are very memory-inefficient, as a new copy of the method would be created for each instance.
+
+*How to empty an arraylist in javascript
+Ans : 
+* Method 1 : arrayList = [] - will set the variable arrayList to a new empty array but if you have referenced this array from another variable, then the original reference array will remain unchanged.
+*Method 2 : arrayList.length = 0; - will clear the existing array by setting its length to 0. This way of emptying the array also updates all the reference variables that point to the original array
