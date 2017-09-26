@@ -27,3 +27,8 @@ Ans: they are very memory-inefficient, as a new copy of the method would be crea
 * Method 1 : arrayList = [] - will set the variable arrayList to a new empty array but if you have referenced this array from another variable, then the original reference array will remain unchanged.
 * Method 2 : arrayList.length = 0; - will clear the existing array by setting its length to 0. This way of emptying the array also updates all the reference variables that point to the original array.
 * Method 3 : arrayList.splice(0, arrayList.length); - implementation above will also work perfectly. This way of emptying the array will also update all the references to the original array.
+
+* How do you check if an object is an array or not?
+* Ans 
+* best way to find out whether or not an object is an instance of a particular class is to use the toString method from Object.prototype
+
