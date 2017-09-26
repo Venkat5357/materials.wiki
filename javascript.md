@@ -45,3 +45,9 @@ Ans: they are very memory-inefficient, as a new copy of the method would be crea
 (function() {
   console.log("Self-Invoking function code logic ");
 })();
+
+* JavaScript Array Unshift(), Shift(), Push(), And Pop():
+* push() -  method can append one or more elements to the end of an array.
+* pop() - method pulls the last element off of the given array and returns it.
+* unshift() -  method can prepend one or more elements to the beginning of an array. 
+* shift() - method pulls the first element off of the given array and returns it.
