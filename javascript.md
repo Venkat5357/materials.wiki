@@ -54,3 +54,9 @@ Ans: they are very memory-inefficient, as a new copy of the method would be crea
 
 Variable typing : 
 * used to assign a number to a variable and then assign string to the same variable.
+
+** Explain window.onload and onDocumentReady?
+
+* The onload function is not run until all the information on the page is loaded. This leads to a substantial delay before any code is executed.
+* onDocumentReady loads the code just after the DOM is loaded. This allows early manipulation of the code.
+
