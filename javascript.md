@@ -36,4 +36,11 @@ Ans: they are very memory-inefficient, as a new copy of the method would be crea
 * Hoisting is JavaScript's default behavior of moving all declarations to the top of the current scope (to the top of the current script or the current function).
 * JavaScript only hoists declarations, not initializations.
 
-* instanceof operator checks the current object and returns true if the object is of the specified type
+* instanceof operator checks the current object and returns true if the object is of the specified type.
+
+** Self Invoking Anonymous Function:
+
+* A self-invoking anonymous function runs immediately when we define it and doesn't have any name at all.(Syntax : 
+(function() {
+  console.log("Self-Invoking function code logic ");
+})();)
