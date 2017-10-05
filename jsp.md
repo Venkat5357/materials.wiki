@@ -42,3 +42,7 @@ sendRedirect(): -
 * used to redirect client request to some other location for further processing ,the new location is available on different server or different context.
 * also called as client side redirect.
 * This method is declared in HttpServletResponse.
+
+Exception Handling in JSP?
+* By errorPage and isErrorPage attributes of page directive
+* By <error-page> element in web.xml file
