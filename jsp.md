@@ -11,7 +11,7 @@ JSP Scripting Elements:
 Scriptlet tag (<% %>):- 
 * used to write javacode.
 *  scriptlet tag can only declare variables not methods.
-* declaration of scriptlet tag is placed inside the _jspService() method.
+* any code written inside the scriptlet tag goes inside _jspService() method.
 
 expression tag(<%= %>) : 
 * code placed within JSP expression tag is written to the output stream of the response.
