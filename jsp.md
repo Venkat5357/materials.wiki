@@ -17,8 +17,9 @@ expression tag(<%= %>) :
 * code placed within JSP expression tag is written to the output stream of the response.
 
 declaration tag (<%! %>):-  
-*  used to declare fields and methods.
+*  used to create class level variables and methods.
 * code written inside the jsp declaration tag is placed outside the service() method of auto generated servlet.
+* can’t use implicit objects inside declaration because JSP implicit objects are local to service method and added by JSP Container while translating JSP page to servlet source code. 
 
 JSP Directives:
 
