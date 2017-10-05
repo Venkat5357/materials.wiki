@@ -14,6 +14,14 @@ difference between $(this) and ‘this’ in jQuery?
 *  jQuery Selector is a function which makes use of expressions to find out matching elements from a DOM based on the given criteria.(ex: selectors start with the dollar sign and parentheses - $()).
 * $() is a synonym of jQuery() function.
 * attr() method can be used to fetch the value of an attribute from the first element in the matched set.
+* prop() - used to fetch the value of a property from the first element in the matched set.
+
+attributes vs properties?
+* Attributes carry additional information about an HTML element and come in name=”value” pairs. You can set an attribute for HTML element and define it while writing the source code. 
+* Property is a representation of an attribute in the HTML DOM tree. once the browser parse your HTML code ,corresponding DOM node will be created which is an object thus having properties.
+* attr() gives you the value of element as it was defines in the html on page load. It is always recommended to use prop() to get values of elements which is modified via javascript/jquery , as it gives you the original value of an element's current state. 
+* attributes do not change and always carry initial(default) values where as properties can change and returns the current value.
+
 *  attr(name, value) method can be used to set the named attribute onto all elements in the wrapped set using the passed value.
 * removeAttr( name ) method can be used to remove an attribute from each of the matched elements.
 * removeClass(class) method remove all or the specified class(es) from the set of matched elements.
