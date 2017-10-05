@@ -11,6 +11,9 @@
 * ServletConfig is used to provide init parameters to the servlet whereas ServletContext is used to provide application level init parameters that all other servlets can use.
 * We can’t set attributes in ServletConfig object whereas we can set attributes in ServletContext that other servlets can use in their implementation.
 
+Servlet Chaining:
+* Servlet Chaining is a process where  the output of one servlet act as a input to another servlet and so on. The Output from the last Servlet is sent back to the browser.
+
 RequestDispatcher:
 * interface is used to forward the request to another resource that can be HTML, JSP or another servlet in same application.
 * also use this to include the content of another resource to the response.
@@ -20,4 +23,3 @@ There are two methods defined in this interface:
 void forward(ServletRequest request, ServletResponse response) – forwards the request from a servlet to another resource (servlet, JSP file, or HTML file) on the server.
 void include(ServletRequest request, ServletResponse response) – includes the content of a resource (servlet, JSP page, HTML file) in the response.
 We can get RequestDispatcher in a servlet using ServletContext getRequestDispatcher(String path) method.
-
