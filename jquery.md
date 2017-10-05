@@ -1,0 +1,21 @@
+* difference between onload() and document.ready()?
+* Ans: Document.ready function is called when DOM is loaded but onload function is called when DOM and Images are loaded on the page.In a page, we can have only one onload function but we can have more than one document.ready function
+
+* difference between find and children methods?
+* Find method is used to find all levels down the DOM tree but children find single level down the DOM tree
+*  jQuery Selector is a function which makes use of expressions to find out matching elements from a DOM based on the given criteria.(ex: selectors start with the dollar sign and parentheses - $()).
+* $() is a synonym of jQuery() function.
+* attr() method can be used to fetch the value of an attribute from the first element in the matched set.
+*  attr(name, value) method can be used to set the named attribute onto all elements in the wrapped set using the passed value.
+* removeAttr( name ) method can be used to remove an attribute from each of the matched elements.
+* removeClass(class) method remove all or the specified class(es) from the set of matched elements.
+
+* three types of selectors in jQuery (CSS Selector, Xpath Selector ,Custom Selector.
+* methods used to provide effects (show(),hide(),fadeIn(),fadeOut(),Toggle().
+* four parameters used for jQuery Ajax method
+The four parameters are
+URL – Need to specify the URL to send the request
+type – Specifies type of request(Get or Post)
+data – Specifies data to be sent to server
+Cache – Whether the browser should cache the requested page
+* $(document).ready() function. Everything inside it will load as soon as the DOM is loaded and before the page contents are loaded.
