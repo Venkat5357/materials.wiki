@@ -1,5 +1,5 @@
 * difference between onload() and document.ready()?
-* Ans: Document.ready function is called when DOM is loaded but onload function is called when DOM and Images are loaded on the page.In a page, we can have only one onload function but we can have more than one document.ready function
+* Ans: Document.ready function to prevent any jQuery code from running before the document is finished loading (is ready) but onload function is called when DOM and Images are loaded on the page.In a page, we can have only one onload function but we can have more than one document.ready function
 
 * difference between find and children methods?
 * Find method is used to find all levels down the DOM tree but children find single level down the DOM tree.
