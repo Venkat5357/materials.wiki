@@ -1,4 +1,5 @@
 * [Cloning](https://github.com/Venkat5357/materials/wiki/cloning)
+* [Collections](https://github.com/Venkat5357/materials/wiki/collections)
 
 Hashmap works on the principle of hashing.key value pairs are stored in buckets(table array) as an object of entry class which is a static netsted class which implements map.entry interface
 when we call put() method to store (key,value) pairs it uses hashcode() on key object to calculate a hash value that is used to find a bucket where Entry object will be stored.
