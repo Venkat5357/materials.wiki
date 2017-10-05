@@ -2,7 +2,9 @@ Implicit Objects :-
 - 9 implicit objects (out,request,response,session,config,application,pageContext,page,exception)
 
 JSP lifecycle :-
-- _jspInit(),_jspService(),_jspDestroy()
+* jspInit() - can override
+* _jspService() - can't override the method
+* jspDestroy() - can override to 
 
 JSP Scripting Elements: 
 
