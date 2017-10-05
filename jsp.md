@@ -47,4 +47,6 @@ sendRedirect(): -
 
 Exception Handling in JSP?
 * By using page directive errorPage and isErrorPage attributes.
-* By <error-page> element in web.xml file
+* By <error-page> element in web.xml file.
+
+* place our JSP pages in WEB-INF directory to avoid direct access to JSP page from client browser. 
