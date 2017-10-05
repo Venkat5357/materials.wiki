@@ -23,3 +23,12 @@ JPA ENTITY LifeCycle:
 Hibernate Specific Cascade Types:
 
 orphan removal: =  which removes an owned object from the database when it’s removed from its owning relationship.
+
+Hibernate N+1 Problem:
+* Hibernate n+1 problems only comes for one to many relationship.
+* N+1 problem occurs if the first query gives the primary object and the second query gives all the child objects for each of the unique primary objects returned.
+* 3 way to resolve the problem
+* Using HQL fetch join(ex: from Department d join fetch d.employees Employee)
+* Left outer join (ex: SELECT * FROM Department d LEFT OUTER JOIN Employee e ON d.id = d.department_id)
+* Using Criteria query (EX: Criteria criteria = session.createCriteria(Department.class);
+criteria.setFetchMode("employees", FetchMode.EAGER);
