@@ -56,3 +56,5 @@ Exception Handling in JSP?
 * By <error-page> element in web.xml file.
 
 * place our JSP pages in WEB-INF directory to avoid direct access to JSP page from client browser. 
+
+* prevent implicit session creation in JSP - use <%@ page session="false" %>
