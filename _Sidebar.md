@@ -3,6 +3,7 @@
 * [Java Design Patterns](https://github.com/Venkat5357/materials/wiki/Design-Patterns)
 * [Servlets](https://github.com/Venkat5357/materials/wiki/servlets)
 * [JSP](https://github.com/Venkat5357/materials/wiki/jsp)
+* [JQuery](https://github.com/Venkat5357/materials/wiki/jquery)
 * [JPA&Hibernate](https://github.com/Venkat5357/materials/wiki/jpahibernate)
 * [Gradle](https://github.com/Venkat5357/materials/wiki/Gradle)
 * [OAuth2.0](https://github.com/Venkat5357/materials/wiki/OAuth2.0)
