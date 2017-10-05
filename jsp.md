@@ -44,5 +44,5 @@ sendRedirect(): -
 * This method is declared in HttpServletResponse.
 
 Exception Handling in JSP?
-* By errorPage and isErrorPage attributes of page directive
+* By using page directive errorPage and isErrorPage attributes.
 * By <error-page> element in web.xml file
