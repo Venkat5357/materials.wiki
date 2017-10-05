@@ -9,6 +9,8 @@
 *  attr(name, value) method can be used to set the named attribute onto all elements in the wrapped set using the passed value.
 * removeAttr( name ) method can be used to remove an attribute from each of the matched elements.
 * removeClass(class) method remove all or the specified class(es) from the set of matched elements.
+* JQuery .each() function is used to loop through each element of the target JQuery Object.
+* JQuery size() and JQuery.lenght both returns the no.of element found in the object.But,jquery.lenght is faster than size() because size() is a method and length is a property.
 
 * three types of selectors in jQuery (CSS Selector, Xpath Selector ,Custom Selector.
 * methods used to provide effects (show(),hide(),fadeIn(),fadeOut(),Toggle().
