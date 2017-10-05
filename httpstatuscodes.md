@@ -1,6 +1,20 @@
 
 https://restfulapi.net/http-status-codes/
 
+Idempotent:
+*  method is said to be idempotent if it returns the same result every time(GET,PUT,DELETE,HEAD, and OPTIONS) are idempotent where as POST is  non-idempotent.
+
+GET VS POST:
+* Get is idempotent also called safe method where as post is non- idempotent.
+* using GET you can send limited data in the header request URL.
+* GET method is not secure because data is exposed in the URL and we can easily bookmark it and send similar request again, POST is secure because data is sent in request body and we can’t bookmark it.
+* GET is the default HTTP method whereas we need to specify method as POST to send request with POST method.
+* Hyperlinks in a page uses GET method.
+
+MIME Type: - 
+* Content-Type” response header is known as MIME Type. Server sends MIME type to client to let them know the kind of data it’s sending.(ex: text/html,application/xml,application/json.
+
+
 HTTP Status Codes:
 
 1xx - informational
