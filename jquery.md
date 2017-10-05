@@ -8,6 +8,9 @@
 *  difference in .css(‘width’) and .width() is the data type of value we specify or return from the both functions.
 *  In .css(‘width’) we have to add “px” in the width value while in .width() we don’t have to add.
 
+difference between $(this) and ‘this’ in jQuery?
+* this and $(this) references the same element but the difference is that “this” is used in traditional way but when “this” is used with $() then it becomes a jQuery object on which we can use the functions of jQuery.
+
 *  jQuery Selector is a function which makes use of expressions to find out matching elements from a DOM based on the given criteria.(ex: selectors start with the dollar sign and parentheses - $()).
 * $() is a synonym of jQuery() function.
 * attr() method can be used to fetch the value of an attribute from the first element in the matched set.
