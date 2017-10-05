@@ -27,9 +27,14 @@ pageDirective:
 * directive defines attributes that apply to an entire JSP page. 
 * some of the attributes are (import,contentType,extends,info,buffer,language,isELIgnored,isThreadSafe,autoFlush,session,pageEncoding,errorPage,isErrorPage)
 
-Include Directive:
+Include Directive:(<%@ include file="resourceName" %>)
 * includes contents of any resource.
-* includes the original content of the included resource at page translation time (better for static files)
+* includes the original content of the included resource at page translation time (better for static files).
+
+Jsp Include action tag(<jsp:include page="relativeURL | <%= expression %>" />  ):
+
+* includes the resource at request time so it is better for dynamic pages.
+* calls the include method. 
 
 TagLib Directive:
 * JSP taglib directive is used to define a tag library that defines many tags.
