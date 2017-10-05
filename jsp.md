@@ -32,10 +32,11 @@ TagLib Directive:
 * JSP taglib directive is used to define a tag library that defines many tags.
 
 Forward():-
+* used to pass the request to another resource for further processing within the same server, another resource    could be any servlet, jsp page any kind of file.
+* This is also called server side redirect.
  * This method is declared in RequestDispatcher Interface.
  * Signature: forward(ServletRequest request, ServletResponse response)
- * used to pass the request to another resource for further processing within the same server, another resource could be any servlet, jsp page any kind of file.
-* This is also called server side redirect.
+ * 
 
 sendRedirect(): - 
 * used to redirect client request to some other location for further processing ,the new location is available on different server or different context.
