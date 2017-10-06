@@ -37,3 +37,8 @@ When elements are removed from an ArrayList space created by the removal of an e
  * clear() method is fast because it gives you O(n) performance, while removeAll which is inherited from AbstractCollection(Collection c) gives O(n^2) performance.
  * clear method loop over ArrayList and assign null to every element to make them eligible for garbage collection, of course if there is no external reference.
  * removeAll() iterate over the collection, checking each element returned by the iterator, in turn, to see if it's contained in the specified collection.  If it's present the it is removed from this collection by using Iterator's remove method. Because of using contains() method, removeAll() performance goes into the range of O(n^2)
+
+* Treemap implements NavigableMap and uses red-black tree as underlying datastructure.
+*java.util.NavigableMap is an interface is a subtype of the java.util.SortedMap interface.
+* Navigable map provides convenient navigation method like lowerKey, floorKey, ceilingKey and higherKey, and provide ways to create a Sub Map from existing Map in Java
+* sortedMap is a interface and TreeMap is the class implementing it.
