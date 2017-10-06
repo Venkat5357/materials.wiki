@@ -48,3 +48,7 @@ Hibernate N+1 Problem:
 * Left outer join (ex: SELECT * FROM Department d LEFT OUTER JOIN Employee e ON d.id = d.department_id)
 * Using Criteria query (EX: Criteria criteria = session.createCriteria(Department.class);
 criteria.setFetchMode("employees", FetchMode.EAGER);
+
+* Hibernate get() vs load() 
+* get() loads the data as soon as it's called where as load() returns a proxy object and loads data only when it’s actually required, so load() is better because it support lazy loading.
+* load() throws exception when data is not found.
