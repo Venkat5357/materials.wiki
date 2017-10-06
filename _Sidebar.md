@@ -4,6 +4,7 @@
 * [Java Design Patterns](https://github.com/Venkat5357/materials/wiki/Design-Patterns)
 * [Servlets](https://github.com/Venkat5357/materials/wiki/servlets)
 * [JSP](https://github.com/Venkat5357/materials/wiki/jsp)
+* [XML](https://github.com/Venkat5357/materials/wiki/xml)
 * [JQuery](https://github.com/Venkat5357/materials/wiki/jquery)
 * [JPA&Hibernate](https://github.com/Venkat5357/materials/wiki/jpahibernate)
 * [Spring](https://github.com/Venkat5357/materials/wiki/spring)
