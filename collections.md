@@ -5,7 +5,14 @@ In Java 8 hash elements use balanced trees instead of linked lists after a certa
  Collision : - result of 2 keys hashing to the same index.
  Avoiding Collision: using linear probing and separate chaining
 linear probing : assigns the next available slot in the table.
- seperate chaining : uses linked list  
+ seperate chaining : uses linked list.
+
+**LinkedHashMap works in java?**
+ * LinkedHashmap is combination of both LinkedList and HashMap
+ * LiknedHashMap maintain a linkedList of elements in order of being inserted or being accessed along with storing elements(key and value) in HashMap.
+ * LinkedHashMap uses an array of Entry objects (Entry[] table) to store elements and maintain two referenes(Entry<K,V> before, after;) to form a doubly linkedList. 
+ * Entry class extends HashMap Entry class and add two references for interconnecting elements to be added in map via put method.
+ *For maintaining a doubly linkedList, LinkedHashMap uses a reference head of Entry type and initializes it before any entries are inserted into the map.
 
 **How Hashset Works internally in java?**
 * Hashset uses Hashmap internally to store it's objects. Whenever you create a HashSet object, one HashMap object associated with it is also created. This HashMap object is used to store the elements you enter in the HashSet. elements you add into HashSet are stored as keys of this HashMap object. The value associated with those keys will be a constant. Every constructor of HashSet class internally creates one HashMap object. Whenever you insert an element into HashSet using add() method, it actually creates an entry in the internally backing HashMap object with element you have specified as it’s key and constant called “PRESENT” as it’s value. This “PRESENT” is defined in the HashSet class as below. private static final Object PRESENT = new Object();add() and remove() method of HashSet class internally calls put() and remove method of backing HashMap object by passing the element you have specified as a key and constant “PRESENT” as it’s value
@@ -24,15 +31,9 @@ When elements are removed from an ArrayList space created by the removal of an e
 *linkFirst() method is used to add an element at the beginnig of the list.
 * when we call add() method its internally calls the linkLast() method to add elements to the list
 
-**LinkedHashMap works in java?**
- * LinkedHashmap is combination of both LinkedList and HashMap
- * LiknedHashMap maintain a linkedList of elements in order of being inserted or being accessed along with storing elements(key and value) in HashMap.
- * LinkedHashMap uses an array of Entry objects (Entry[] table) to store elements and maintain two referenes(Entry<K,V> before, after;) to form a doubly linkedList. 
- * Entry class extends HashMap Entry class and add two references for interconnecting elements to be added in map via put method.
- *For maintaining a doubly linkedList, LinkedHashMap uses a reference head of Entry type and initializes it before any entries are inserted into the map.
+
 
 **clear vs RemoveAll(Collection c)?**
  * clear() method is fast because it gives you O(n) performance, while removeAll which is inherited from AbstractCollection(Collection c) gives O(n^2) performance.
  * clear method loop over ArrayList and assign null to every element to make them eligible for garbage collection, of course if there is no external reference.
  * removeAll() iterate over the collection, checking each element returned by the iterator, in turn, to see if it's contained in the specified collection.  If it's present the it is removed from this collection by using Iterator's remove method. Because of using contains() method, removeAll() performance goes into the range of O(n^2)
-
