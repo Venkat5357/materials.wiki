@@ -23,6 +23,9 @@ Variables declared in their own scope,parent function scope and global namespace
 
 ** == vs ===
 * “==” checks only for equality in value whereas “===” returns false if either the value or the type of the two variables are different.
+**EventLoop:**
+* Event Loop is a queue of callback functions. When an async function executes, the callback function is pushed into the queue. The JavaScript engine doesn't start processing the event loop until the code after an async function has executed
+
 
 **What is the drawback of creating true private methods in JavaScript?**
 Ans: they are very memory-inefficient, as a new copy of the method would be created for each instance.
