@@ -32,8 +32,9 @@ CascadeType.ALL : all entity state changes are propogated to child entities.
 JPA ENTITY LifeCycle:
 1) New / Transient: An object is instantiated but not yet associated with an Entity Manager and has no representation in the database. - when create new object using new 
 2) Managed / Persisted. - when called persist()
-3) Detached: Detached entity objects are objects in a special state in which they are not managed by any EntityManager but still represent objects in the database. Detached objects are often returned from a persistence tier to the web layer where they can be displayed to the end-user in some form. Changes can be made to a detached object, but these changes won\'t be persisted to the database until the entity is reassociated with a persistence context (the entity is merged back to an EntityManager to become managed again).
+3) Detached: Detached entity objects are objects in a special state in which they are not managed by any EntityManager but still represent objects in the database. Detached objects are often returned from a persistence tier to the web layer where they can be displayed to the end-user in some form. Changes can be made to a detached object, but these changes won\'t be persisted to the database until the entity is reassociated with a persistence context (the entity is merged back to an EntityManager to become managed again). -> used detach() method.
 4) Removed. -> when called remove() method.
+* Detached objects can be attached to any EntityManager by using the merge method
 
 Hibernate Specific Cascade Types:
 
