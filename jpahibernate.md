@@ -1,6 +1,12 @@
 FetchType.LAZY = Doesn’t load the relationships unless explicitly “asked for” via getter
 FetchType.EAGER = Loads ALL relationships
 
+JPA INHERITANCE STRATEGIES:
+* SINGLE TABLE,JOIN TABLE,TABLE PER CONCRETE CLASS
+* SINGLE TABLE - MAPS ALL Fields from both super and subclasses and creates a single table.discriminator value plays key role in differentiating the values.(@Discriminator)
+* JOIN TABLE - shares the referenced column which contains unique values to join the table. (@PrimaryKeyJoinColumn(referencedColumnName="sid")).
+* TABLE_PER_CLASS - create a table for each sub entity and all attributes will also be mapped to columns of the child entity tables.
+
 User @OneToOne(fetch=FetchType.EAGER)  or @OneToOne(fetch=FetchType.LAZY) 
 JPA Cascade Types
 The cascade types supported by the Java Persistence Architecture are as below:
