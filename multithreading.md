@@ -51,4 +51,12 @@
 * used to indicate that the currently running thread should run after the thread on which join in invoked completes.
 * guarantee that the currently running thread will stop it's execution and will run after the joined thread completes.
 
+**Thread Safety:**
+* Synchronization is the tool using which we can achieve thread safety, JVM guarantees that synchronized code will be executed by only one thread at a time. java keyword synchronized is used to create synchronized code and internally it uses locks on Object or Class to make sure only one thread is executing the synchronized code.
+* Thread that is trying to access the code that is marked as synchronized should acquire lock from the object.
+
+**Deadlock:**
+* when two or more threads are waiting for each other to release lock and get stuck for infinite time, situation is called deadlock . It will only happen in case of multitasking.
+* use ordering access to resolve dead lock issue.
+
 * stop(),suspend(),resume() and destroy() are deprecated methods instead use sleep or interrupt()
