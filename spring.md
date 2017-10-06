@@ -1,4 +1,4 @@
-Dependency injection : - design pattern that removes dependencies from the code.a class recieves the instances of objects it needs(dependecies) from an external sources rather than creating them itself.
+Dependency injection : - design pattern that impelents inversion of control for resolving dependencies from the code.a class recieves the instances of objects it needs(dependecies) from an external sources rather than creating them itself.
 
 Inversion of Cotroll : - principle in software engineering by which control of objects is transferred to a container.
 
