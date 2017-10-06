@@ -52,3 +52,19 @@ criteria.setFetchMode("employees", FetchMode.EAGER);
 * Hibernate get() vs load() 
 * get() loads the data as soon as it's called where as load() returns a proxy object and loads data only when it’s actually required, so load() is better because it support lazy loading.
 * load() throws exception when data is not found.
+
+
+Hibernate Cache:- 
+* different types of Cache :- First Level Cache , Second Level Cache , Query Cache
+* First Level Cache - 
+* first level cache is associated with the Session object and enabled by default and no way to disable it.provides methods through to  delete selected objects from the cache or clear the cache completely.
+
+* second level cache is disabled by default but can enabled through configuration.
+* set <property name="hibernate.cache.use_second_level_cache">true</property> in hibernate-config.xml.
+* Query cahce: hibernate can also cache result set of a query.it caches only identifier values and results of value type.
+
+save() vs persists():
+* difference between save and persist is there return type
+* persist also INSERT records into database but return type of persist is void while return type of save is Serializable object
+* persist() method guarantees that it will not execute an INSERT statement if it is called outside of transaction boundaries.
+
