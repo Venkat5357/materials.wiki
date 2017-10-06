@@ -22,7 +22,7 @@ Variables declared in their own scope,parent function scope and global namespace
 * It makes it possible for a function to have "private" variables.
 
 ** == vs ===
-* “==” checks only for equality in value whereas “===” is a stricter equality test and returns false if either the value or the type of the two variables are different.
+* “==” checks only for equality in value whereas “===” returns false if either the value or the type of the two variables are different.
 
 **What is the drawback of creating true private methods in JavaScript?**
 Ans: they are very memory-inefficient, as a new copy of the method would be created for each instance.
