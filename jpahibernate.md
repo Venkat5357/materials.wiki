@@ -1,5 +1,5 @@
 FetchType.LAZY = Doesn’t load the relationships unless explicitly “asked for” via getter
-FetchType.EAGER = Loads ALL relationships
+FetchType.EAGER = all dependent entities are automatically loaded in memory from database.
 
 **JPA INHERITANCE STRATEGIES:**
 * SINGLE TABLE,JOIN TABLE,TABLE PER CONCRETE CLASS
@@ -20,6 +20,12 @@ CascadeType.REFRESH : does the same thing for the refresh() operation.
 CascadeType.REMOVE : removes all related entities association with this setting when the owning entity is deleted.
 CascadeType.DETACH : detaches all related entities if a “manual detach” occurs.
 CascadeType.ALL : all entity state changes are propogated to child entities.
+
+@Entity Relationships:-
+* OnetoOne -> default is Join Column mapping  and default fetch type is EAGAR
+* ManytoOne-> default is Join Column mapping  and default fetch type is EAGAR.
+* OnetoMany -> default is Join table mapping  and default fetch type is lazy.
+* ManytoMany ->  default is Join table mapping and default fetch type is lazy.
 
 * Entity manager javax.persistence.EntityManager provides the operations from and to the database, e.g. find objects, persists them, remove objects from the database,
 
