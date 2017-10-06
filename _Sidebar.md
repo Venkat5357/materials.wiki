@@ -12,3 +12,4 @@
 * [JavaScript](https://github.com/Venkat5357/materials/wiki/javascript)
 * [UI Related](https://github.com/Venkat5357/materials/wiki/uirelated)
 * [HTTP Status Code ](https://github.com/Venkat5357/materials/wiki/httpstatuscodes)
+* [softwaremethology ](https://github.com/Venkat5357/materials/wiki/methodologies)
