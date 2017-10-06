@@ -23,7 +23,7 @@
 
 **InterThread Communication:**
 * All about synchronized threads to communicate with each other.
-* Mechanism in which a thread is paused running in it's critical section and allowed other thread to enter in the same critical section to be executed.
+* Mechanism in which a currently running thread is paused running in it's critical section and allowed other thread to enter in the same critical section to be executed.
 * implemented by wait(),notify() and notifyAll methods of object class.
 
 **Wait():-**
