@@ -6,7 +6,7 @@
 
 **difference between undefined and not defined?**
 if we try to reference a variable which is neither declared nor defined - then the result is not defined.
-when we try to access a variable that is declared but not defined yet - then the result is  undefined
+when we try to access a variable that is declared but not assigned any value - then the result is  undefined
 
 * functions are objects in JavaScript, you can pass functions to other functions as variables.
 
