@@ -25,3 +25,7 @@ Bean Post Processors:
 @Repository – Indicates DAO component in the persistence layer. Automatic exception translation in your persistence layer.which will act as database repository
 @Service – Indicates a Service component in the business layer.   
 @Controller – Indicates a controller component in the presentation layer.
+
+Circular Dependency
+
+When A -> B -> A, A is dependent on B and vice-versa. Spring’s IOC container will detect such circular dependencies at runtime and throws ObjectCurrentlyInCreationException. This is more prevalent in the case of constructor injection.
