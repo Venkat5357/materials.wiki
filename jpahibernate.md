@@ -1,14 +1,17 @@
 FetchType.LAZY = Doesn’t load the relationships unless explicitly “asked for” via getter
 FetchType.EAGER = Loads ALL relationships
 
-JPA INHERITANCE STRATEGIES:
+**JPA INHERITANCE STRATEGIES:**
 * SINGLE TABLE,JOIN TABLE,TABLE PER CONCRETE CLASS
 * SINGLE TABLE - MAPS ALL Fields from both super and subclasses and creates a single table.discriminator value plays key role in differentiating the values.(@Discriminator)
 * JOIN TABLE - shares the referenced column which contains unique values to join the table. (@PrimaryKeyJoinColumn(referencedColumnName="sid")).
 * TABLE_PER_CLASS - create a table for each sub entity and all attributes will also be mapped to columns of the child entity tables.
 
 User @OneToOne(fetch=FetchType.EAGER)  or @OneToOne(fetch=FetchType.LAZY) 
-JPA Cascade Types
+
+**JPA Cascade EVENTS:**
+* propagate entity state changes from parent to child entities.
+* By default events are not propagated.
 The cascade types supported by the Java Persistence Architecture are as below:
 
 CascadeType.PERSIST : means that save() or persist() operations cascade to related entities.
@@ -16,7 +19,7 @@ CascadeType.MERGE : means that related entities are merged when the owning entit
 CascadeType.REFRESH : does the same thing for the refresh() operation.
 CascadeType.REMOVE : removes all related entities association with this setting when the owning entity is deleted.
 CascadeType.DETACH : detaches all related entities if a “manual detach” occurs.
-CascadeType.ALL : is shorthand for all of the above cascade operations.
+CascadeType.ALL : all entity state changes are propogated to child entities.
 
 * Entity manager javax.persistence.EntityManager provides the operations from and to the database, e.g. find objects, persists them, remove objects from the database,
 
