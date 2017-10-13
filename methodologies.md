@@ -1,6 +1,12 @@
-**Test-Driven Development:**
-
-* you write a test before you writing functional code enough.
-* first step is to quickly add a test, basically just enough code to fail.
-*you then update your functional code to make it pass the new tests.
-* Instead of writing functional code first and then your testing code, you instead write your test code before your functional code.  Furthermore, you do so in very small steps *one test and a small bit of corresponding functional code at a time.
+**Test Driven Development(TTD):**
+* starts with designing and developing tests for every small functionality of an application.
+* first start with writing failed test cases and correct the failed tests before writing new code (before development)
+* helps to avoid duplication of code as we write a small amount of code at a time in order to pass tests.
+**TTD Cycle:**
+* write a test -> Make it run -> refactor -> repeat process.
+**Advantages:**
+* more focus is on writing production code.
+* identify bugs early
+* you achieve 100% coverage test.
+* better designed and cleaner code.
+* easy to refactor
