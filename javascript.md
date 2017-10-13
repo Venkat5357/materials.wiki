@@ -67,3 +67,15 @@ Variable typing :
 * The onload function is not run until all the information on the page is loaded. This leads to a substantial delay before any code is executed.
 * onDocumentReady loads the code just after the DOM is loaded. This allows early manipulation of the code.
 
+Prototypes:
+
+* important aspect of objects in javascript.
+* adds inheritance type of functinality to javascript object.
+
+
+object.create function used in creating objects and specifying the objects prototype.
+
+object.defineProperty function that lets us specify our own properties onto objects.
+
+* we can access object properties with dot notation or with square brackets and the property name as a string.
+
