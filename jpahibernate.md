@@ -65,6 +65,6 @@ Hibernate Cache:-
 
 save() vs persists():
 * difference between save and persist is there return type
-* persist also INSERT records into database but return type of persist is void while return type of save is Serializable object
+* persist INSERT records into database but return type of persist is void while return type of save is Serializable object
 * persist() method guarantees that it will not execute an INSERT statement if it is called outside of transaction boundaries.
 
