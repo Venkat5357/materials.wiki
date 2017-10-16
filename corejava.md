@@ -1,5 +1,6 @@
 * [Cloning](https://github.com/Venkat5357/materials/wiki/cloning)
 * [Collections](https://github.com/Venkat5357/materials/wiki/collections)
+* [Garbage Collection](https://github.com/Venkat5357/materials/wiki/garbagecollection)
 
 Method overloading : - more than one method with same name but different arguments in same class is called method overloading.
 Method Overriding : - when we have two methods with same signature,one in parent class and another in child class.
