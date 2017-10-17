@@ -17,6 +17,7 @@ property descriptor:
 * use for in loop to loop over each of the property in any object.
 * use JSON.stringify(cat) - serialize the cat object to JSON.
 
+Property Attributes:
 Writable Attribute:
 * allows to define whether the property value can be changed from it's intial value.
 * you can change the property attributes using the Object.defineProperty method (Ex: Object.defineProperty(cat,'name',{writable:false})).
