@@ -1,7 +1,7 @@
 Creating JavaScript Objects:
 * using object lirerals - simply define properties and their values inside braces {} - easiest and commonly used way to create objects in javascript.
 * using constructor functions with new keyword.
-* using object.create(Object.prototype,{set properties}) - 
+* using object.create(Object.prototype,{set properties inside curly braces}) - 
 * both object literals and constructor funtions internally uses object.create to create new function.
 * using es6 classes.
 
