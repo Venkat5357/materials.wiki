@@ -1,3 +1,5 @@
+* [Objects&prototype](https://github.com/Venkat5357/materials/wiki/corejava)
+
 * global variables belong to the window object
 * local variable can only be used inside the function where it is defined
 * Global and local variables with the same name are different variables. Modifying one does not modify the other.
