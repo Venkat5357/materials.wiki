@@ -17,6 +17,8 @@ when we try to access a variable that is declared but not assigned any value - t
 
 **Closure:**
 * A closure is a function defined inside another function (called the parent function), and has access to variables that are declared and defined in the parent function scope.
+*It makes it possible for a function to have "private" variables. 
+* using self invoking anonymous function (IIFE) you write closures.
 closure has access to variables in three scopes:
 Variables declared in their own scope,parent function scope and global namespace.
 
@@ -48,12 +50,14 @@ Ans: they are very memory-inefficient, as a new copy of the method would be crea
 
 * instance of operator checks the current object and returns true if the object is of the specified type.
 
-** Self Invoking Anonymous Function:
-
+** Self Invoking Anonymous Function or (IIFE-Immediately invoked function expression):
+* self-invoking function is function which invokes itself immediately.
 * A self-invoking anonymous function runs immediately when we define it and doesn't have any name at all.Syntax : 
 (function() {
   console.log("Self-Invoking function code logic ");
 })();
+* used to write closures.
+* enables you to execute code once without cluttering the global namespace (without declaring any globals).
 
 * JavaScript Array Unshift(), Shift(), Push(), And Pop():
 * push() -  method can append one or more elements to the end of an array.
