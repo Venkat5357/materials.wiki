@@ -42,7 +42,7 @@ Getters and Setters:
 
 JavaScript ProtoTypes and Inheritance:
 * prototype is an object that exists in memory on every function in javascript.
-* object do not have a prototype property but does have _protp_ property.
+* object do not have a prototype property but does have (__proto__) property.
 * when a function is created it gets a prototype object created and attached to it behind the scenes.
 * if that function is used as a constructor function with the new keyword the object that is created has a proto property that is pointing to the same object that is the function prototype.
 
