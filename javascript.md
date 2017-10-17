@@ -1,4 +1,4 @@
-* [Objects&prototype](https://github.com/Venkat5357/materials/wiki/corejava)
+* [Objects&prototype](https://github.com/Venkat5357/materials/wiki/JavascriptObject&prototypes)
 
 * global variables belong to the window object
 * local variable can only be used inside the function where it is defined
