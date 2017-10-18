@@ -66,10 +66,12 @@ Ans: they are very memory-inefficient, as a new copy of the method would be crea
 * enables you to execute code once without cluttering the global namespace (without declaring any globals).
 
 * JavaScript Array Unshift(), Shift(), Push(), And Pop():
-* push() -  method can append one or more elements to the end of an array.
+* push() -  allows to add one or more elements to end of array.
+* unshift() -  allows to add  one or more elements to the beginning of an array. 
 * pop() - method pulls the last element off of the given array and returns it.
-* unshift() -  method can prepend one or more elements to the beginning of an array. 
 * shift() - method pulls the first element off of the given array and returns it.
+* splice() - used for adding or removing elements from an array or can be be used to add elements in the middle of an Array.When using splice to add elements to an array, the second argument would be zero
+ex:ar.splice(3, 0, 'a', 'b', 'c');
 
 Variable typing : 
 * used to assign a number to a variable and then assign string to the same variable.
