@@ -71,7 +71,7 @@ Ans: they are very memory-inefficient, as a new copy of the method would be crea
 * pop() - method pulls the last element off of the given array and returns it.
 * shift() - method pulls the first element off of the given array and returns it.
 * splice() - used for adding or removing elements from an array or can be be used to add elements in the middle of an Array.When using splice to add elements to an array, the second argument would be zero
-ex:ar.splice(3, 0, 'a', 'b', 'c');
+ex:ar.splice(3, 0, 'a', 'b', 'c'); SYNTAX: array.splice(index, howmany, item1, ....., itemX)
 
 Variable typing : 
 * used to assign a number to a variable and then assign string to the same variable.
