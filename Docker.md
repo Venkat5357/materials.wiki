@@ -95,8 +95,10 @@ Common Docker Hub commands
 * tag 		Tag an image into a repository
 
 **Docker Swarm:**
+* Managing a cluster of docker engine.
 * allows you to run a multi-container application on multiple hosts.
 * It allows you to create and access a pool of Docker hosts using the full suite of Docker tools.
+* 
 
 **Docker-level commands:**
 
