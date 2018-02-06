@@ -15,6 +15,7 @@
 * [Docker](https://github.com/Venkat5357/materials/wiki/Docker)
 * [Unix](https://github.com/Venkat5357/materials/wiki/unix)
 * [JavaScript](https://github.com/Venkat5357/materials/wiki/javascript)
+* [Angular](https://github.com/Venkat5357/materials/wiki/Angular)
 * [UI Related](https://github.com/Venkat5357/materials/wiki/uirelated)
 * [HTTP Status Code ](https://github.com/Venkat5357/materials/wiki/httpstatuscodes)
 * [softwaremethology ](https://github.com/Venkat5357/materials/wiki/methodologies)
