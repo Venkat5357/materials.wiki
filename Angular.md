@@ -1,6 +1,6 @@
 
 * [Reactive Forms](https://github.com/Venkat5357/materials/wiki/reactiveforms)
-
+* [Routing](https://github.com/Venkat5357/materials/wiki/routing)
 Angular Routing:-
 
 Route Configuration:-
