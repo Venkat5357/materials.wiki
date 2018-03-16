@@ -1,5 +1,6 @@
 Welcome to the materials wiki!
 
+https://plnkr.co/edit/FDAAg8gJvsnBKdQzQRaD?p=preview -- resuable errors component
 
 https://plnkr.co/edit/R1ERvqK97HcQjwJymoaT?p=preview  -- readonly form
 
