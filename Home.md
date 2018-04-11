@@ -28,4 +28,4 @@ https://plnkr.co/edit/R1ERvqK97HcQjwJymoaT?p=preview  -- readonly form
     this.isAllSelected() ? this.selection.clear() : data.forEach(row => this.selection.select(row));
   }
 
-
+https://stackblitz.com/edit/angular-snackbar?file=app%2Fapp.component.ts
